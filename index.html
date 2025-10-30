@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Booking System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="booking-card">
+            <h1>Online Booking System</h1>
+            <p class="subtitle">Book your slot quickly and easily</p>
+
+            <form id="bookingForm">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required />
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required />
+                </div>
+
+                <div class="input-group">
+                    <label>Service Type</label>
+                    <select id="service" required>
+                        <option value="">-- Select Service --</option>
+                        <option>Salon Appointment</option>
+                        <option>Doctor Consultation</option>
+                        <option>Hotel Room</option>
+                        <option>Event Ticket</option>
+                    </select>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group half">
+                        <label>Date</label>
+                        <input type="date" id="date" required />
+                    </div>
+                    <div class="input-group half">
+                        <label>Time</label>
+                        <input type="time" id="time" required />
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Book Now</button>
+            </form>
+        </div>
+
+        <div class="booking-list">
+            <h2>📋 Confirmed Bookings</h2>
+            <ul id="bookingsList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
